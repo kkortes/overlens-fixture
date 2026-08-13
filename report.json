@@ -1,0 +1,64 @@
+{
+  "baseSha": "18beee58b49540f16f3776e610e74f6e5f363c3d",
+  "sourcePr": 1,
+  "sourceSha": "1234567890abcdef1234567890abcdef12345678",
+  "pages": [
+    {
+      "file": "desktop-dark/home.png",
+      "status": "changed",
+      "diffPercent": 0.28
+    },
+    {
+      "file": "desktop-dark/pricing.png",
+      "status": "added"
+    },
+    {
+      "file": "desktop-dark/promo.png",
+      "status": "removed"
+    },
+    {
+      "file": "desktop-light/home.png",
+      "status": "changed",
+      "diffPercent": 17.41
+    },
+    {
+      "file": "desktop-light/pricing.png",
+      "status": "added"
+    },
+    {
+      "file": "desktop-light/promo.png",
+      "status": "removed"
+    },
+    {
+      "file": "desktop-light/settings_personal-info.png",
+      "status": "changed",
+      "diffPercent": 0.06
+    },
+    {
+      "file": "mobile-dark/home.png",
+      "status": "changed",
+      "diffPercent": 0.39
+    },
+    {
+      "file": "mobile-dark/pricing.png",
+      "status": "added"
+    },
+    {
+      "file": "mobile-dark/promo.png",
+      "status": "removed"
+    },
+    {
+      "file": "mobile-light/home.png",
+      "status": "changed",
+      "diffPercent": 0.44
+    },
+    {
+      "file": "mobile-light/pricing.png",
+      "status": "added"
+    },
+    {
+      "file": "mobile-light/promo.png",
+      "status": "removed"
+    }
+  ]
+}
